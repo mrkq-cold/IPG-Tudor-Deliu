@@ -205,6 +205,7 @@ section h3{font-family:var(--titluri);font-size:1.25rem;line-height:1.25;margin:
 .echipa .imagine{aspect-ratio:4/5;margin-bottom:10px}
 .echipa strong{display:block}
 .echipa span.functie{color:var(--gri);font-size:.95rem}
+@media (max-width:560px){.echipa{grid-template-columns:1fr 1fr;gap:20px 16px}}
 
 /* Galerie */
 .galerie{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
@@ -214,6 +215,11 @@ section h3{font-family:var(--titluri);font-size:1.25rem;line-height:1.25;margin:
   .galerie{grid-template-columns:1fr 1fr}
   .galerie .imagine:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/9}
 }
+
+/* Cadre didactice */
+.profesori{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+.profesori li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--linie)}
+@media (max-width:700px){.profesori{grid-template-columns:1fr}}
 
 /* Contact */
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
